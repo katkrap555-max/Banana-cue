@@ -1,0 +1,10 @@
+{
+  "appId": "com.bananaband.cue",
+  "appName": "Banana Cue",
+  "webDir": "www",
+  "server": {
+    "url": "https://banana-cue-app.netlify.app",
+    "allowNavigation": ["banana-cue-app.netlify.app"]
+  },
+  "ios": { "contentInset": "never", "backgroundColor": "#0b0b0a" }
+}
